@@ -6,6 +6,20 @@ collected here. Version numbers follow [VERSIONING.md](VERSIONING.md).
 
 ---
 
+## 1.16 — 6 December 2026
+
+Parallax 1.16.0 lets you correct any HR payment, prints the salary sheet for the people you pick, and shows the day's money out on Daily Closing.
+
+### New
+- **Edit any HR payment.** Salary, advance, loan, bonus, wages and increment payments now have **Edit** beside **Undo**, on HR ▸ Pay, HR ▸ Ledger and HR ▸ Wages & Increment. Change the date, where the money came from, the amount or the note, and save. The payment keeps its slip number, and the books and Daily Closing follow in one step. An advance a salary has already taken money back from cannot be edited.
+- **Salary sheet for the people you choose.** **Salary sheet (A4)** on HR ▸ Pay and HR ▸ Overview opens a list: pick the month, tap a branch, untick anyone you don't want, print. The sheet has a new **End balance** column ("to pay" when we owe them, "owed" when they owe us). Wage workers are on it with their advances and loans.
+- **Total Paid Out Today on Daily Closing.** A red line just above Expected Closing Balance totals everything paid out that day: **Cash** (everything the drawer paid: expenses, supplier payments, advances, salary, wages, increment, refunds), **Bank** and **Owner cash**, each on its own.
+
+### Before you update
+- No database change. A backup of HQ was taken just before release. HQ updates itself; then use **Settings ▸ Application ▸ Force update all machines**.
+
+---
+
 ## 1.15 — 6 December 2026
 
 Parallax 1.15.0 redoes HR around one new page, **HR ▸ Pay**: pick a person, see everything with them, pay them any way, and print a slip they sign.
