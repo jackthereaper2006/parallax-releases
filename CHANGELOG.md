@@ -6,6 +6,31 @@ collected here. Version numbers follow [VERSIONING.md](VERSIONING.md).
 
 ---
 
+## 1.15 — 6 December 2026
+
+Parallax 1.15.0 redoes HR around one new page, **HR ▸ Pay**: pick a person, see everything with them, pay them any way, and print a slip they sign.
+
+### New
+- **HR ▸ Pay.** Choose an employee and see what they owe us (advance and loan apart), what we owe them, their days this month and everything ever paid to them.
+  - Pay **salary, wages, an advance, a loan or a bonus** from the same panel, from any till, bank or owner cash. It shows the cash to hand over and what they will owe after.
+  - **Pay & print slip** prints two slips (employee copy and office copy) with "Received by (sign or thumb)" and "Paid by" lines. Choose **Thermal slip ×2** or **A4 (2 copies, cut line)**.
+  - A **day calendar**: click a day to mark present, absent, paid leave or off. The month's attendance (and so the salary) follows it.
+  - A **loan can have a monthly instalment**; each salary then offers that instalment to take back.
+  - Every payment in the list has **Slip** (print again) and **Undo**.
+- **HR ▸ Overview** now lists who still needs paying this month, each with **Pay ›**; a **Needs a look** box (contracts waiting or missing, contracts whose pay is out of date, loans with no instalment); the latest payments with **Slip**; and the **Salary sheet (A4)** for the month.
+- **HR ▸ Employees** opens a person beside the list, with **Pay**, **Ledger** and **Contract** buttons and a **Contract** column. If someone's pay changed after they signed their contract, it says so and **Make a new version** opens the next contract with today's pay. New people start from **New hire (contract)**.
+- **HR ▸ Ledger**: type a name to find a person, print an **A4 statement** with a line for them to sign, see days off among the entries, and **Slip** on every payment.
+- **HR ▸ Wages & Increment** is one page for both pots: what each earned, paid and has left, and who was paid from it. **Pay ›** opens HR ▸ Pay with the pot already chosen.
+
+### Changed
+- **Salary Run, Advances, Loans and Bonuses pages are gone.** All of it is on HR ▸ Pay (one person at a time). The A4 salary sheet moved to HR ▸ Overview.
+- A month's salary takes back only advances and loans given by the end of that month.
+
+### Before you update
+- A small database change (a new table for daily attendance marks and a new column for a loan's instalment). A backup of HQ was taken just before release and the change was rehearsed on a copy of it. HQ updates itself; then use **Settings ▸ Application ▸ Force update all machines**.
+
+---
+
 ## 1.14 — 26 November 2026
 
 Parallax 1.14.0 lets you sell a received special order straight onto a bill, and gives Owner drawing its own button.
