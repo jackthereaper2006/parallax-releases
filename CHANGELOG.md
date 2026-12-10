@@ -6,6 +6,21 @@ collected here. Version numbers follow [VERSIONING.md](VERSIONING.md).
 
 ---
 
+## 1.17 — 10 December 2026
+
+Parallax 1.17.0 adds **Change Grade**: move stock from B grade to A grade (or A to B) when it turns out better or worse than it was bought as.
+
+### New
+- **Production ▸ Change Grade.** Pick the product (for example *Sheet Blue B (9x12)*) and the amount; the same product in the other grade fills itself in. Record it, and the amount leaves one grade and goes into the other.
+  - **The cost goes with it.** Stock moved from B to A keeps what the B stock cost, and sells at the A price, so profit on the bill is the A price minus the B cost. A to B works the same way. Prices are not changed.
+  - Only products that exist in both grades under the same name are offered (sheets, jumbo rolls, X-ray sheets).
+  - Like other production entries, a change made by staff waits for approval; it can be reversed from the job.
+
+### Before you update
+- No database change. A backup of HQ was taken just before release. HQ updates itself; then use **Settings ▸ Application ▸ Force update all machines**.
+
+---
+
 ## 1.16 — 6 December 2026
 
 Parallax 1.16.0 lets you correct any HR payment, prints the salary sheet for the people you pick, and shows the day's money out on Daily Closing.
