@@ -6,6 +6,29 @@ collected here. Version numbers follow [VERSIONING.md](VERSIONING.md).
 
 ---
 
+## 1.18 — 24 December 2026
+
+Parallax 1.18.0 adds **Year by Year**, a page that shows whether this year is ahead of last year, and gives **every branch its own low-stock minimum**.
+
+### New
+- **Reports ▸ Year by Year.** Two years side by side, month by month, with one clear answer: *Gaining* or *Losing*, and by how much. Switch between Sales, Gross profit, Net profit and Bills.
+  - The running month is compared with the same days of last year, and a month counts only when both years have it.
+  - Leave out what is billed to your own shop with one button. It prints.
+  - **Add old sales** (owner only) loads daily totals from the software used before Parallax. It is done once and stays. A day Parallax already has bills for is refused, so nothing is counted twice. No bill, stock or account changes.
+- **Low-stock minimums for each branch.** The factory can alert at 5,000 and a shop at 500 for the same product. Each branch is checked on its own stock, so a full factory no longer hides an empty shop.
+  - Set it on the product, on a line of the Inventory report, or for a whole category at once with **Set minimum for many**.
+  - A product with no branch minimum works exactly as before.
+- **Reorder report by branch.** One line for each branch that has a minimum, with that branch's stock, daily use and how much to order. Stock the factory sends to the shops counts as factory use.
+
+### Fixed
+- Picking a product by name on a bill now shows the stock of the branch you are selling from, not all branches added together.
+- A network component was updated for security.
+
+### Before you update
+- This version adds to the database. A backup of HQ was taken just before release. HQ updates itself; then use **Settings ▸ Application ▸ Force update all machines**.
+
+---
+
 ## 1.17 — 10 December 2026
 
 Parallax 1.17.0 adds **Change Grade**: move stock from B grade to A grade (or A to B) when it turns out better or worse than it was bought as.
