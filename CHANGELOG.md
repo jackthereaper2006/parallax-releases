@@ -6,6 +6,31 @@ collected here. Version numbers follow [VERSIONING.md](VERSIONING.md).
 
 ---
 
+## 2.0 — 24 December 2026
+
+Parallax 2.0 is the biggest update so far: **fewer pages, one look for every list, and clear rules for who may do what**.
+
+### New
+- **Needs attention.** The main pages open with what is waiting: unpaid suppliers, short stock, days not closed, entries to approve. Each line opens the place to fix it.
+- **Production ▸ Make List.** What to make and what there is too much of, measured against the same days last year.
+- **Settings ▸ Users ▸ Authority.** Each person gets a job, and limits for buying, paying suppliers and discounts. Above a limit, an owner types a PIN on that screen. While the owners are away, somebody can stand in between two dates, and it ends by itself. An owner can end it from a phone.
+- **The cashier's pot cannot go wrong quietly.** Once a day is closed, nobody can take cash out of it; Parallax offers Owner Cash instead. Daily Closing says when the pot is off, and which days did it.
+- **Old customers can be hidden**, so lists show the people who still buy.
+
+### Changed
+- The menu is shorter. Pages that asked the same question are now one page.
+- Every list has the same search, filters, totals and buttons, on a computer and on a phone.
+
+### Fixed
+- Daily Closing could save a count of 0 after the day or branch was changed.
+- A cash purchase with no supplier was missing from Daily Closing.
+- Paying from "who still needs paying" on an earlier month booked the current month.
+
+### Before you update
+- This version adds to the database. A backup of HQ was taken just before release. HQ updates itself; then use **Settings ▸ Application ▸ Force update all machines** the same day. A till still on 1.18 works, but a discount above the limit is refused there without a PIN box.
+
+---
+
 ## 1.18 — 24 December 2026
 
 Parallax 1.18.0 adds **Year by Year**, a page that shows whether this year is ahead of last year, and gives **every branch its own low-stock minimum**.
