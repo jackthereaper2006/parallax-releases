@@ -6,6 +6,24 @@ collected here. Version numbers follow [VERSIONING.md](VERSIONING.md).
 
 ---
 
+## 2.1 — 27 December 2026
+
+Parallax 2.1.0 lets you give someone **the stock report without showing what the stock is worth**.
+
+### New
+- **Stock report, quantities only.** In **Settings ▸ Users**, a new switch, *See the Stock report and Reorder*, opens **Reports ▸ Stock** for one person: what is on hand in every branch, what is low, and what to reorder. They can also set low-stock minimums if they may already adjust stock.
+  - Without permission to see cost prices, the cost and the value of stock are not shown or printed, and are never sent to their computer.
+  - The switch is on for admins and off for everyone else until an owner turns it on. No other report opens with it.
+
+### Changed
+- **Reports ▸ Stock** now asks for this permission. Before, any signed-in person could open it, value included.
+- The page called *Value* is now called *On hand*.
+
+### Before you update
+- A backup of HQ was taken just before release. HQ updates itself; then use **Settings ▸ Application ▸ Force update all machines** the same day. A till still on 2.0 cannot open the Stock and Reorder reports until it updates; billing is not affected.
+
+---
+
 ## 2.0 — 24 December 2026
 
 Parallax 2.0 is the biggest update so far: **fewer pages, one look for every list, and clear rules for who may do what**.
