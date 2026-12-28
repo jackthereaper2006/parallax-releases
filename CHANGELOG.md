@@ -6,6 +6,21 @@ collected here. Version numbers follow [VERSIONING.md](VERSIONING.md).
 
 ---
 
+## 2.2 — 28 December 2026
+
+Parallax 2.2.0 lets you choose **how many copies of a bill print**, and remembers it.
+
+### New
+- **Copies: 1, 2 or 3 on the Sale Invoice**, beside *Complete Sale*. 1 prints the customer's copy, 2 adds the cashier's, 3 adds the salesman's.
+  - Set it once and it stays, through sign-outs, restarts and updates, until somebody picks another number.
+  - The question after saving a bill and the *Reprint* button both follow it.
+  - Each computer has its own number. Every computer starts at 3, as before.
+
+### Before you update
+- A backup of HQ was taken just before release. HQ updates itself; then use **Settings ▸ Application ▸ Force update all machines**.
+
+---
+
 ## 2.1 — 27 December 2026
 
 Parallax 2.1.0 lets you give someone **the stock report without showing what the stock is worth**.
