@@ -6,6 +6,22 @@ collected here. Version numbers follow [VERSIONING.md](VERSIONING.md).
 
 ---
 
+## 2.3 — 28 December 2026
+
+Parallax 2.3.0 adds the **Assistant**, a chat beside every page, for an owner who has set it up on their own computer.
+
+### New
+- **Assistant (Ctrl+J).** Ask about the shop in your own words, or paste a photo. It looks things up by itself.
+  - Anything it wants to save is shown on a card first, filled in from your own records, and saved only when you press **Approve**.
+  - It has its own memory. *New chat* starts fresh and keeps the memory; *Clear memory* forgets everything.
+  - It cannot edit or delete posted entries, pay salaries, or touch users, PINs, settings or backups.
+- It appears only on a computer where it has been set up, and only for the one owner who switched it on. Nobody else sees any change.
+
+### Before you update
+- A backup of HQ was taken just before release. HQ updates itself; then use **Settings ▸ Application ▸ Force update all machines**.
+
+---
+
 ## 2.2 — 28 December 2026
 
 Parallax 2.2.0 lets you choose **how many copies of a bill print**, and remembers it.
